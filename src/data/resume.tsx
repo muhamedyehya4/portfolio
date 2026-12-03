@@ -149,7 +149,7 @@ export const DATA = {
     },
     {
       title: "Relay: AI SaaS Landing Page",
-      href: "https://yehya-demos.vercel.app/launch",
+      href: "/demos/relay",
       dates: "Live demo",
       active: true,
       description:
@@ -158,7 +158,7 @@ export const DATA = {
       links: [
         {
           type: "Live Demo",
-          href: "https://yehya-demos.vercel.app/launch",
+          href: "/demos/relay",
           icon: <Icons.globe className="size-3" />,
         },
       ],
@@ -167,16 +167,16 @@ export const DATA = {
     },
     {
       title: "Northwind: Analytics Dashboard",
-      href: "https://yehya-demos.vercel.app/dashboard",
+      href: "/demos/northwind",
       dates: "Live demo",
       active: true,
       description:
         "Store admin dashboard with the numbers an owner checks every morning.\n\n• KPI cards with trends, revenue chart with previous-period comparison.\n• Traffic sources, top products with low-stock alerts.\n• Orders table with search, status filters and sorting.",
-      technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Recharts", "Motion"],
+      technologies: ["Next.js", "TypeScript", "Tailwind CSS", "SVG charts", "Motion"],
       links: [
         {
           type: "Live Demo",
-          href: "https://yehya-demos.vercel.app/dashboard",
+          href: "/demos/northwind",
           icon: <Icons.globe className="size-3" />,
         },
       ],
@@ -185,7 +185,7 @@ export const DATA = {
     },
     {
       title: "Atlas: AI Chat App",
-      href: "https://yehya-demos.vercel.app/assistant",
+      href: "/demos/atlas",
       dates: "Live demo",
       active: true,
       description:
@@ -194,7 +194,7 @@ export const DATA = {
       links: [
         {
           type: "Live Demo",
-          href: "https://yehya-demos.vercel.app/assistant",
+          href: "/demos/atlas",
           icon: <Icons.globe className="size-3" />,
         },
       ],
@@ -203,7 +203,7 @@ export const DATA = {
     },
     {
       title: "Haven Studio: Booking App",
-      href: "https://yehya-demos.vercel.app/booking",
+      href: "/demos/haven",
       dates: "Live demo",
       active: true,
       description:
@@ -212,7 +212,7 @@ export const DATA = {
       links: [
         {
           type: "Live Demo",
-          href: "https://yehya-demos.vercel.app/booking",
+          href: "/demos/haven",
           icon: <Icons.globe className="size-3" />,
         },
       ],
