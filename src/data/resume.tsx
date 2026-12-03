@@ -148,6 +148,78 @@ export const DATA = {
       video: "",
     },
     {
+      title: "Relay: AI SaaS Landing Page",
+      href: "https://yehya-demos.vercel.app/launch",
+      dates: "Live demo",
+      active: true,
+      description:
+        "Marketing site for an AI support product, built to convert.\n\n• Interactive product preview: click a ticket and watch the agent resolve it.\n• Animated pricing toggle, bento feature grid, count-up stats and FAQ.\n• Fully responsive, respects reduced-motion settings.",
+      technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Motion"],
+      links: [
+        {
+          type: "Live Demo",
+          href: "https://yehya-demos.vercel.app/launch",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/demo-relay.jpg",
+      video: "",
+    },
+    {
+      title: "Northwind: Analytics Dashboard",
+      href: "https://yehya-demos.vercel.app/dashboard",
+      dates: "Live demo",
+      active: true,
+      description:
+        "Store admin dashboard with the numbers an owner checks every morning.\n\n• KPI cards with trends, revenue chart with previous-period comparison.\n• Traffic sources, top products with low-stock alerts.\n• Orders table with search, status filters and sorting.",
+      technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Recharts", "Motion"],
+      links: [
+        {
+          type: "Live Demo",
+          href: "https://yehya-demos.vercel.app/dashboard",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/demo-northwind.jpg",
+      video: "",
+    },
+    {
+      title: "Atlas: AI Chat App",
+      href: "https://yehya-demos.vercel.app/assistant",
+      dates: "Live demo",
+      active: true,
+      description:
+        "ChatGPT-style assistant interface, ready to plug into any AI model.\n\n• Streaming answers with markdown, lists and copyable code blocks.\n• Stop, regenerate, copy and model picker.\n• Chat history sidebar, auto-growing input, mobile layout.",
+      technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Motion"],
+      links: [
+        {
+          type: "Live Demo",
+          href: "https://yehya-demos.vercel.app/assistant",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/demo-atlas.jpg",
+      video: "",
+    },
+    {
+      title: "Haven Studio: Booking App",
+      href: "https://yehya-demos.vercel.app/booking",
+      dates: "Live demo",
+      active: true,
+      description:
+        "Online booking flow for a spa, salon or clinic.\n\n• Treatment and specialist selection, calendar with open and taken slots.\n• Form validation and an animated confirmation screen.\n• Live booking summary that updates as you go.",
+      technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Motion"],
+      links: [
+        {
+          type: "Live Demo",
+          href: "https://yehya-demos.vercel.app/booking",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/demo-haven.jpg",
+      video: "",
+    },
+    {
       title: "Avoure — Luxury Home Decor Storefront",
       href: "https://avoure-storefront-nu.vercel.app/eg",
       dates: "2026",
