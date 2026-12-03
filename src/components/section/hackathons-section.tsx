@@ -21,9 +21,8 @@ export default function HackathonsSection() {
             <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">I keep sharpening the craft</h2>
             <p className="text-muted-foreground md:text-lg/relaxed lg:text-base/relaxed xl:text-lg/relaxed text-balance text-center">
               Competitive programming contests and professional certificates I&apos;ve
-              earned alongside university &mdash; from the ICPC Egyptian Collegiate
-              Programming Contest to Google and ALX programmes in AI, digital
-              marketing and e-commerce.
+              earned alongside university &mdash; from ICPC national finals to
+              Google and ALX programmes in AI, digital marketing and e-commerce.
             </p>
           </div>
         </div>

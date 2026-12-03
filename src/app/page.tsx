@@ -8,7 +8,7 @@ import ContactSection from "@/components/section/contact-section";
 import HackathonsSection from "@/components/section/hackathons-section";
 import ProjectsSection from "@/components/section/projects-section";
 import WorkSection from "@/components/section/work-section";
-import { ArrowUpRight, FileText } from "lucide-react";
+import { ArrowUpRight, FileText, Mail } from "lucide-react";
 import { externalLinkProps } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import fs from "fs";
@@ -37,9 +37,15 @@ export default function Page() {
               delay={BLUR_FADE_DELAY}
               text={DATA.description}
             />
-            {cvAvailable && (
-              <BlurFade delay={BLUR_FADE_DELAY * 2}>
-                <div className="flex gap-2 pt-2">
+            <BlurFade delay={BLUR_FADE_DELAY * 2}>
+              <div className="flex gap-2 pt-2">
+                <Button asChild size="sm">
+                  <Link href={`mailto:${DATA.contact.email}?subject=Project%20inquiry`}>
+                    <Mail className="size-4" aria-hidden />
+                    Hire me
+                  </Link>
+                </Button>
+                {cvAvailable && (
                   <Button asChild size="sm" variant="outline">
                     <Link
                       href="/cv.pdf"
@@ -51,9 +57,9 @@ export default function Page() {
                       View CV
                     </Link>
                   </Button>
-                </div>
-              </BlurFade>
-            )}
+                )}
+              </div>
+            </BlurFade>
           </div>
         </div>
       </section>

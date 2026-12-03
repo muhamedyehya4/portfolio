@@ -18,12 +18,10 @@ export const DATA = {
   name: "Mohamed Yehya",
   initials: "MY",
   url: "https://mohamedyehya.vercel.app",
-  location: "Cairo, Egypt",
-  locationLink: "https://www.google.com/maps/place/cairo",
   description:
-    "Software developer in Cairo. Next.js, TypeScript, Postgres, Supabase — multi-tenant apps, e-commerce, workflow automation.",
+    "Full-stack developer. I build web apps, dashboards and automations with Next.js, TypeScript and Supabase. Open to freelance and contract work.",
   summary:
-    "I build multi-tenant web apps and automation systems: role-based access, row-level security, server-side validation, race-condition-safe bookings. Stack is TypeScript and Next.js on Postgres via Supabase, plus n8n for workflow automation. B.Sc. in Computer Science, Egyptian Chinese University.",
+    "I build web apps end to end: CRMs, booking systems, admin dashboards, storefronts, and the automations that connect them. My stack is TypeScript and Next.js on Postgres/Supabase, with n8n for workflows.\n\nI care about the parts that stop an app from breaking in production: who can see what, validation on the server, and no double bookings. Computer Science student, available now for remote work.",
   skills: [
     { name: "TypeScript", icon: Typescript },
     { name: "JavaScript", icon: Javascript },
@@ -75,37 +73,13 @@ export const DATA = {
       company: "Fiverr (Freelance)",
       href: "",
       badges: [],
-      location: "Cairo, Egypt",
-      title: "Freelance Software Developer",
+      location: "Remote",
+      title: "Freelance Full-Stack Developer",
       logoUrl: "/Fiverrlogo.png",
       start: "Feb 2026",
       end: "Present",
       description:
-        "• Built and shipped a multi-tenant real estate CRM for a brokerage, with Postgres row-level security and role-based lead routing (Next.js, Supabase). • Built a bilingual (EN/AR) gym management platform with QR attendance, server-side subscription validation and WhatsApp reminders. • Built a headless Medusa v2 + Next.js e-commerce storefront and admin for a Cairo home-decor brand.",
-    },
-    {
-      company: "Taskeen Egypt",
-      href: "",
-      badges: [],
-      location: "Cairo, Egypt",
-      title: "Property Advisor",
-      logoUrl: "/taskeen.png",
-      start: "Nov 2025",
-      end: "Feb 2026",
-      description:
-        "Managed client relationships from first contact through deal closure: lead qualification, property presentations, negotiation and contract finalization.",
-    },
-    {
-      company: "Shahba Designs",
-      href: "",
-      badges: [],
-      location: "Cairo, Egypt",
-      title: "Social Media Specialist",
-      logoUrl: "/shahba.png",
-      start: "Aug 2025",
-      end: "Oct 2025",
-      description:
-        "Ran the brand's social accounts end to end: content planning, posting and audience engagement. Shot and edited video content for campaigns.",
+        "• Built and shipped a lead-management CRM for a real estate brokerage: ad leads routed to managers, team leaders and agents, each seeing only their own data. • Built a gym management platform with QR check-in, subscription tracking and automatic WhatsApp renewal reminders. • Built an e-commerce storefront and admin dashboard for a home-decor brand.",
     },
   ],
   education: [
@@ -122,10 +96,10 @@ export const DATA = {
     {
       title: "Top Notch Athletics: Gym Management Platform",
       href: "https://top-notch-athletics.vercel.app/demo",
-      dates: "2026 - Present",
+      dates: "2026",
       active: true,
       description:
-        "Bilingual (EN/AR, RTL) Next.js platform for a Cairo gym: public marketing site plus a role-separated internal system for admins, staff, coaches and athletes.\n\n• Attendance via permanent per-account QR codes, with subscription status, sessions-remaining and duplicate-check-in validated server-side, not in the UI.\n• Row-level security isolating data by role (admin/staff/coach/athlete) at the database layer.\n• WhatsApp expiry reminders wired through Evolution API against subscription state in Postgres.\n\nClient: [@top.notch.egypt](https://www.instagram.com/top.notch.egypt)",
+        "Members check in with a QR code, the gym sees who's active, and expiring members get a WhatsApp reminder automatically. Public website plus a staff system with separate views for admins, staff, coaches and athletes.\n\n• QR check-in that blocks expired subscriptions and double check-ins.\n• Each role only sees its own data, enforced in the database, not just the UI.\n• Bilingual (English/Arabic, right-to-left).\n\nBuilt for [Top Notch Athletics](https://www.instagram.com/top.notch.egypt)",
       technologies: [
         "Next.js",
         "TypeScript",
@@ -150,10 +124,10 @@ export const DATA = {
     {
       title: "Real Estate CRM for Brokerage Firms",
       href: "https://demo-portfolio.webcrm.app/demo",
-      dates: "2026 - Present",
+      dates: "2026",
       active: true,
       description:
-        "Multi-tenant CRM for Egyptian real estate brokerages. Leads from Meta and TikTok ads land in a shared pool, then route down through managers, team leaders and agents.\n\n• Postgres row-level security enforcing per-agent data isolation across a shared multi-tenant schema.\n• Role-based access hierarchy (manager → team leader → agent) with server-side enforcement of what each role can see and edit.\n• Lead-discipline rules run server-side: daily pull cap, mandatory comments on status changes, stale leads recycled back to the pool.\n\nLive demo seeds an admin account with ~3,900 leads and resets nightly.\n\nClient: [@shahba.investments](https://www.instagram.com/shahba.investments/)",
+        "Leads from Meta and TikTok ads land in one pool and get routed to managers, team leaders and agents, so no lead gets lost or hoarded. Multi-tenant: one app, many brokerages, fully separated data.\n\n• Agents only see their own leads; managers see their team.\n• Built-in discipline: daily lead caps, required notes on every status change, and stale leads go back to the pool.\n• Live demo has ~3,900 sample leads and resets nightly.\n\nClient: [Shahba Investments](https://www.instagram.com/shahba.investments/)",
       technologies: [
         "Next.js",
         "TypeScript",
@@ -176,11 +150,11 @@ export const DATA = {
     {
       title: "Avoure — Luxury Home Decor Storefront",
       href: "https://avoure-storefront-nu.vercel.app/eg",
-      dates: "2026 - Present",
+      dates: "2026",
       active: true,
       description:
-        "Headless e-commerce storefront on Medusa v2 + Next.js 15 for a Cairo home-decor brand.\n\n• Single-page progressive checkout with a cash-on-delivery flow and guest order tracking.\n• Demo runs fully client-side against a mocked catalog, cart and order API, with no live backend.",
-      technologies: ["Next.js", "Medusa v2", "TypeScript", "Tailwind", "Supabase"],
+        "Headless storefront for a home-decor brand, built on Medusa v2 and Next.js 15.\n\n• One-page checkout and order tracking without an account.\n• The demo runs on sample products and orders, so you can click through the full buying flow.",
+      technologies: ["Next.js", "Medusa v2", "TypeScript", "Tailwind"],
       links: [
         {
           type: "Live Demo",
@@ -194,10 +168,10 @@ export const DATA = {
     {
       title: "Avoure — Commerce Admin Dashboard",
       href: "https://avoure-admin-demo-site.vercel.app/app/orders",
-      dates: "2026 - Present",
+      dates: "2026",
       active: true,
       description:
-        "The Avoure store's Medusa admin dashboard with a custom store-lock widget.\n\n• Runs backend-free via a Mock Service Worker API layer intercepting the Medusa Admin SDK's requests.\n• Orders, products, customers and inventory are browsable and editable; edits persist in-session until reload.",
+        "The admin side of the Avoure store: orders, products, customers and inventory, plus a custom widget to lock the store during maintenance.\n\n• Try it freely: the demo runs on sample data and resets when you reload.",
       technologies: ["React", "Medusa Admin SDK", "MSW", "TypeScript"],
       links: [
         {
@@ -212,10 +186,10 @@ export const DATA = {
     {
       title: "Clinic Automation System",
       href: "https://github.com/muhamedyehya4/clinic-automation-system",
-      dates: "2026 - Present",
+      dates: "2026",
       active: true,
       description:
-        "n8n + Postgres + LLM WhatsApp booking and automation system for a clinic: 4 pipelines, 148 nodes, handling intake, scheduling and follow-ups end to end.\n\n• LLM classifies inbound WhatsApp intent and drives routing across booking, risk triage, escalation and review-request paths.\n• Booking agent checks slot availability via a Postgres advisory-locked stored procedure; unique constraints and NULL-guarded updates stop reminders and triage alerts firing twice.\n\nBuilt with a team of four; I owned system architecture and workflow design.",
+        "Patients book, reschedule and get reminders over WhatsApp, with an AI assistant handling the conversation. 4 n8n pipelines, 148 nodes, Postgres underneath.\n\n• AI reads each message and routes it: booking, urgent triage, escalation to staff, or a review request.\n• Two patients can't grab the same slot, and nobody gets the same reminder twice.\n\nTeam of four; I designed the architecture and the workflows.",
       technologies: ["n8n", "PostgreSQL", "LLM", "WhatsApp API"],
       links: [
         {
@@ -230,11 +204,11 @@ export const DATA = {
   ],
   hackathons: [
     {
-      title: "ICPC Egyptian Collegiate Programming Contest: Honorable Mention",
+      title: "ICPC ECPC National Finals: Honorable Mention",
       dates: "August 2025",
-      location: "Cairo, Egypt",
+      location: "",
       description:
-        "Earned an Honorable Mention at the 2025 ICPC Egyptian Collegiate Programming Contest, the national finals of the International Collegiate Programming Contest.",
+        "Honorable Mention at the 2025 ECPC, the national finals of the International Collegiate Programming Contest.",
       image: "/icpc.png",
       issuer: "ICPC",
       links: [
@@ -249,7 +223,7 @@ export const DATA = {
     {
       title: "ICPC ECPC Qualifications: 28th Place",
       dates: "July 2025",
-      location: "Cairo, Egypt",
+      location: "",
       description:
         "Placed 28th in the 2025 ICPC ECPC qualification round, competing on algorithmic problem solving under contest time limits.",
       image: "/icpc.png",
