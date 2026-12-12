@@ -40,9 +40,9 @@ export default function Page() {
             <BlurFade delay={BLUR_FADE_DELAY * 2}>
               <div className="flex gap-2 pt-2">
                 <Button asChild size="sm">
-                  <Link href={`mailto:${DATA.contact.email}?subject=Project%20inquiry`}>
+                  <Link href={`mailto:${DATA.contact.email}?subject=Career%20Expo%202026`}>
                     <Mail className="size-4" aria-hidden />
-                    Hire me
+                    Contact me
                   </Link>
                 </Button>
                 {cvAvailable && (

@@ -19,9 +19,9 @@ export const DATA = {
   initials: "MY",
   url: "https://mohamedyehya.vercel.app",
   description:
-    "Full-stack developer. I build web apps, dashboards and automations with Next.js, TypeScript and Supabase. Open to freelance and contract work.",
+    "Computer Science student (cybersecurity track) and full-stack developer with real apps in production. Open to internships and junior roles in software, cloud and security.",
   summary:
-    "I build web apps end to end: CRMs, booking systems, admin dashboards, storefronts, and the automations that connect them. My stack is TypeScript and Next.js on Postgres/Supabase, with n8n for workflows.\n\nI care about the parts that stop an app from breaking in production: who can see what, validation on the server, and no double bookings. Computer Science student, available now for remote work.",
+    "Third-year Computer Science student at Egyptian Chinese University, specializing in cybersecurity. Alongside my degree I build and ship web apps end to end: a CRM used by a real estate brokerage, a gym management platform, an e-commerce store and its admin dashboard. My stack is TypeScript and Next.js on Postgres/Supabase, with n8n for automation.\n\nI focus on the security side of every app I build: role-based access enforced in the database, validation on the server, and data that each user can only see if they should. ICPC national finalist (Honorable Mention, 2025).\n\nBased in Cairo. Available now for internships and junior roles, hybrid or on-site.",
   skills: [
     { name: "TypeScript", icon: Typescript },
     { name: "JavaScript", icon: Javascript },
@@ -86,41 +86,13 @@ export const DATA = {
     {
       school: "Egyptian Chinese University",
       href: "",
-      degree: "B.Sc. in Computer Science",
+      degree: "B.Sc. in Computer Science (Cybersecurity track)",
       logoUrl: "/NewECULogo.png",
       start: "2024",
       end: "2028",
     },
   ],
   projects: [
-    {
-      title: "Top Notch Athletics: Gym Management Platform",
-      href: "https://top-notch-athletics.vercel.app/demo",
-      dates: "2026",
-      active: true,
-      description:
-        "Members check in with a QR code, the gym sees who's active, and expiring members get a WhatsApp reminder automatically. Public website plus a staff system with separate views for admins, staff, coaches and athletes.\n\n• QR check-in that blocks expired subscriptions and double check-ins.\n• Each role only sees its own data, enforced in the database, not just the UI.\n• Bilingual (English/Arabic, right-to-left).\n\nBuilt for [Top Notch Athletics](https://www.instagram.com/top.notch.egypt)",
-      technologies: [
-        "Next.js",
-        "TypeScript",
-        "Tailwind CSS",
-        "Supabase",
-        "PostgreSQL",
-        "Row Level Security",
-        "Vercel",
-        "Evolution API",
-        "i18n / RTL",
-      ],
-      links: [
-        {
-          type: "Live Demo",
-          href: "https://top-notch-athletics.vercel.app/demo",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "/topnotch-cover.png",
-      video: "",
-    },
     {
       title: "Real Estate CRM for Brokerage Firms",
       href: "https://demo-portfolio.webcrm.app/demo",
@@ -148,75 +120,31 @@ export const DATA = {
       video: "",
     },
     {
-      title: "Relay: AI SaaS Landing Page",
-      href: "/demos/relay",
-      dates: "Live demo",
+      title: "Top Notch Athletics: Gym Management Platform",
+      href: "https://top-notch-athletics.vercel.app/demo",
+      dates: "2026",
       active: true,
       description:
-        "Marketing site for an AI support product, built to convert.\n\n• Interactive product preview: click a ticket and watch the agent resolve it.\n• Animated pricing toggle, bento feature grid, count-up stats and FAQ.\n• Fully responsive, respects reduced-motion settings.",
-      technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Motion"],
+        "Members check in with a QR code, the gym sees who's active, and expiring members get a WhatsApp reminder automatically. Public website plus a staff system with separate views for admins, staff, coaches and athletes.\n\n• QR check-in that blocks expired subscriptions and double check-ins.\n• Each role only sees its own data, enforced in the database, not just the UI.\n• Bilingual (English/Arabic, right-to-left).\n\nBuilt for [Top Notch Athletics](https://www.instagram.com/top.notch.egypt)",
+      technologies: [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase",
+        "PostgreSQL",
+        "Row Level Security",
+        "Vercel",
+        "Evolution API",
+        "i18n / RTL",
+      ],
       links: [
         {
           type: "Live Demo",
-          href: "/demos/relay",
+          href: "https://top-notch-athletics.vercel.app/demo",
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "/demo-relay.jpg",
-      video: "",
-    },
-    {
-      title: "Northwind: Analytics Dashboard",
-      href: "/demos/northwind",
-      dates: "Live demo",
-      active: true,
-      description:
-        "Store admin dashboard with the numbers an owner checks every morning.\n\n• KPI cards with trends, revenue chart with previous-period comparison.\n• Traffic sources, top products with low-stock alerts.\n• Orders table with search, status filters and sorting.",
-      technologies: ["Next.js", "TypeScript", "Tailwind CSS", "SVG charts", "Motion"],
-      links: [
-        {
-          type: "Live Demo",
-          href: "/demos/northwind",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "/demo-northwind.jpg",
-      video: "",
-    },
-    {
-      title: "Atlas: AI Chat App",
-      href: "/demos/atlas",
-      dates: "Live demo",
-      active: true,
-      description:
-        "ChatGPT-style assistant interface, ready to plug into any AI model.\n\n• Streaming answers with markdown, lists and copyable code blocks.\n• Stop, regenerate, copy and model picker.\n• Chat history sidebar, auto-growing input, mobile layout.",
-      technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Motion"],
-      links: [
-        {
-          type: "Live Demo",
-          href: "/demos/atlas",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "/demo-atlas.jpg",
-      video: "",
-    },
-    {
-      title: "Haven Studio: Booking App",
-      href: "/demos/haven",
-      dates: "Live demo",
-      active: true,
-      description:
-        "Online booking flow for a spa, salon or clinic.\n\n• Treatment and specialist selection, calendar with open and taken slots.\n• Form validation and an animated confirmation screen.\n• Live booking summary that updates as you go.",
-      technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Motion"],
-      links: [
-        {
-          type: "Live Demo",
-          href: "/demos/haven",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "/demo-haven.jpg",
+      image: "/topnotch-cover.png",
       video: "",
     },
     {
